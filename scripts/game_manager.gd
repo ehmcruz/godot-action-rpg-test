@@ -48,6 +48,7 @@ func init (root_: Node2D) -> void:
 
 func change_map (map_id: MapID) -> void:
 	var current_map_id : MapID = self.current_level.map.id
+	quest_manager.current_quest.on_level_unloaded(self.current_level)
 	self.current_level.queue_free()
 
 	var next_level_id : LevelID = quest_manager.current_quest.level_of_map[map_id]

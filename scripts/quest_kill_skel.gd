@@ -14,8 +14,14 @@ func _init () -> void:
 func on_level_loaded (level_: Level) -> void:
 	var level = level_ as Level_City_00
 	if level:
-		self.boss.position = level.get_node("marker_boss_skel").position
+		var boss_position = level.get_node("marker_boss_skel").position
+		self.boss.position = boss_position
 		level.add_child(self.boss)
+
+func on_level_unloaded (level_: Level) -> void:
+	var level = level_ as Level_City_00
+	if level:
+		level.remove_child(self.boss)
 
 func on_enemy_destroyed (enemy: Enemy) -> void:
 	if enemy == self.boss:
