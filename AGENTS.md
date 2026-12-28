@@ -1,0 +1,39 @@
+# AGENTS.md
+
+## Overview
+Game made with the Godot engine (version 4.8, GDScript language).
+
+## About the game
+- Genre: RPG.
+- 2D top-down gameplay.
+
+## Folder structure
+- `assets/`: images, sounds, and music.
+- `scenes/`: scene files (`.tscn`).
+- `scripts/`: GDScript scripts (`.gd`).
+
+## Conventions
+- File names use snake_case.
+- Class names declared with `class_name` use PascalCase.
+- Use static typing for variables and functions.
+- One script per scene, with the same name as the scene.
+- Use English in all file and folder names.
+- Use English names for all variables, functions, classes, and other code identifiers.
+
+## Image assets
+- All artwork are stored in the `assets/` folder.
+- Never create or edit image files; artwork is produced by humans or by another AI, referred to as Designer.
+- Read `TILESET.md` before making any tilemap-related changes.
+- When creating a scene with tilesets, use one `TileMapLayer` per object category (for example: floor, buildins, objects, and any other category).
+- When placing a large tileset object on a TileMapLayer, paint every tile it occupies, not only the top-left tile.
+- Fill all the tiles of the floor TileMapLayer.
+
+## How to validate changes
+- Validations will be performed by humans.
+
+## Rules
+- Do not change the `.godot` folder.
+- Do not change the `.git` folder.
+- Do not change the `.gitignore` file.
+- Do not move assets without updating every scene reference to the new location.
+- Before renaming a script, check the scenes that use it.
