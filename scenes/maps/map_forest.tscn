@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=4 uid="uid://bqhmn6w833r2l"]
+[gd_scene format=4 uid="uid://bqhmn6w833r2l"]
 
 [ext_resource type="Texture2D" uid="uid://cjajf27djvhbq" path="res://assets/tileset/grass_middle.png" id="1_0u4mg"]
 [ext_resource type="Script" uid="uid://d0fi2qgc6gti6" path="res://scripts/map_forest.gd" id="1_6y4gl"]

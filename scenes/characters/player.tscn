@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://w6dng65fdvd"]
+[gd_scene format=3 uid="uid://w6dng65fdvd"]
 
 [ext_resource type="PackedScene" uid="uid://u4pgq8hntw86" path="res://scenes/character.tscn" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://0ymdoiaqy1qd" path="res://scripts/player.gd" id="2_g2els"]

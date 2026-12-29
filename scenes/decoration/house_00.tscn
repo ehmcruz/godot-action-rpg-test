@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://b6gy7lai3ukbb"]
+[gd_scene format=3 uid="uid://b6gy7lai3ukbb"]
 
 [ext_resource type="Texture2D" uid="uid://ceki2tqpcqyrv" path="res://assets/sprites/env/house_00.png" id="1_tgas7"]
 

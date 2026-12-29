@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://ctocrnin3xj31"]
+[gd_scene format=3 uid="uid://ctocrnin3xj31"]
 
 [ext_resource type="Script" uid="uid://xl6o13ijrhdx" path="res://scripts/level_city_00.gd" id="1_1ooro"]
 [ext_resource type="PackedScene" uid="uid://uyl4055y6lnx" path="res://scenes/map_city.tscn" id="2_w07an"]

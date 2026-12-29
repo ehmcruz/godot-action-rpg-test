@@ -12,8 +12,8 @@ enum LevelID {
 }
 
 var level_scenes = {
-	LevelID.Forest_00 : preload("res://scenes/level_forest_00.tscn"),
-	LevelID.City_00 : preload("res://scenes/level_city_00.tscn")
+	LevelID.Forest_00 : preload("res://scenes/levels/level_forest_00.tscn"),
+	LevelID.City_00 : preload("res://scenes/levels/level_city_00.tscn")
 }
 
 var marker_names = {
@@ -22,7 +22,7 @@ var marker_names = {
 }
 
 var world_view_scene = preload("res://scenes/world_view.tscn")
-var player_scene = preload("res://scenes/player.tscn")
+var player_scene = preload("res://scenes/characters/player.tscn")
 
 var world : Node2D
 var player : Player = null

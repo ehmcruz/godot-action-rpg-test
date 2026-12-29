@@ -1,7 +1,7 @@
 extends Quest
 class_name Quest_KillSkel
 
-var boss_scene = preload("res://scenes/enemy.tscn")
+var boss_scene = preload("res://scenes/characters/enemy.tscn")
 var boss : Enemy = null
 
 func _init () -> void:

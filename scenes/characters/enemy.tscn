@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://t8p1b2g8ai87"]
+[gd_scene format=3 uid="uid://t8p1b2g8ai87"]
 
 [ext_resource type="Script" uid="uid://uxciqi1jidnu" path="res://scripts/enemy.gd" id="2_md0e3"]
 [ext_resource type="Texture2D" uid="uid://bk38w14ci17i4" path="res://assets/sprites/enemies/skeleton.png" id="3_4ra3w"]
