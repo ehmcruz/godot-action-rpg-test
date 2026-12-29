@@ -148,7 +148,7 @@ dialogic_default_action={
 
 [layer_names]
 
-2d_physics/layer_1="collider"
+2d_physics/layer_1="pushbox"
 2d_physics/layer_2="hitbox"
 2d_physics/layer_3="hurtbox"
 
