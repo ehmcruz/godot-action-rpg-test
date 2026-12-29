@@ -19,6 +19,7 @@ Game made with the Godot engine (version 4.8, GDScript language).
 - One script per scene, with the same name as the scene.
 - Use English in all file and folder names.
 - Use English names for all variables, functions, classes, and other code identifiers.
+- Indent with TAB characters, never spaces.
 
 ## Image assets
 - All artwork are stored in the `assets/` folder.
@@ -32,8 +33,9 @@ Game made with the Godot engine (version 4.8, GDScript language).
 - Validations will be performed by humans.
 
 ## Rules
-- Do not change the `.godot` folder.
-- Do not change the `.git` folder.
-- Do not change the `.gitignore` file.
+- Never modify, delete, or move the `.godot/` directory or any of its contents.
+- Never modify, delete, or move the `.git/` directory or any of its contents.
+- Never modify, delete, or move the `.gitignore` file.
+- Never modify, delete, or move the `AGENTS.md` file.
 - Do not move assets without updating every scene reference to the new location.
 - Before renaming a script, check the scenes that use it.

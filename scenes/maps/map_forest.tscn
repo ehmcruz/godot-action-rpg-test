@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d0fi2qgc6gti6" path="res://scripts/map_forest.gd" id="1_6y4gl"]
 [ext_resource type="TileSet" uid="uid://cresikdfqs4kc" path="res://resources/tiles.tres" id="2_fjxt4"]
+[ext_resource type="PackedScene" path="res://scenes/characters/elf-npc.tscn" id="4_qp3yj"]
 [ext_resource type="PackedScene" uid="uid://18t321xkjcw1" path="res://scenes/decoration/tree_00.tscn" id="5_6nb3w"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0u4mg"]
@@ -30,5 +31,8 @@ shape = SubResource("RectangleShape2D_0u4mg")
 
 [node name="marker_from_city" type="Marker2D" parent="." unique_id=346476181]
 position = Vector2(4.89375, 1.57038)
+
+[node name="ElfNpc" parent="." unique_id=723708868 instance=ExtResource("4_qp3yj")]
+position = Vector2(3, -2)
 
 [connection signal="body_entered" from="area_exits_city" to="." method="_on_area_exits_city_body_entered"]
