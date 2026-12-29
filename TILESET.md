@@ -37,17 +37,35 @@ Required:
 |---|---|---|
 | `pos` | `[row, column]` | Position of the cell |
 | `name` | string | Name describing the drawing; unique per object |
-| `category` | string | `"floor"`, `"wall"`, `"object"`, `"building"` or `"decoration"` |
+| `type` | string | `"floor"`, `"wall"`, `"object"`, `"building"` or `"decoration"` |
 | `size_in_tiles` | `[height, width]` |
 
 For large objects (objects that occupy more than one tile), only the **top-left** tile is specified.
 
-Optional (omit if not applicable):
+### Optional (omit if not applicable):
 
 | Field | Type | Description |
 |---|---|---|
 | `base_point` | `[y, x]` | Point where the object touches the ground, in pixels from the object's top-left corner |
 | `note` | string | Free-form remarks |
+
+### Transition tiles
+
+A transition tile is a tile that represents the visual change between two areas or terrain types. A transition tile must include the following fields in addition to the required tile fields:
+
+| Field | Type | Description |
+|---|---|---|
+| `transition` | boolean | Always `true` |
+| `tile_top_left` | string | Name of the tile represented by the top-left corner of the transition |
+| `tile_top_right` | string | Name of the tile represented by the top-right corner of the transition |
+| `tile_bottom_left` | string | Name of the tile represented by the bottom-left corner of the transition |
+| `tile_bottom_right` | string | Name of the tile represented by the bottom-right corner of the transition |
+
+
+- `tile_top_left`, `tile_top_right`, `tile_bottom_left`, and `tile_bottom_right` must each match the `name` of an existing tile item in `tiles`.
+- The referenced tiles must occupy the same grid and use the same `tile_size`.
+- A non-transition tile must not include `transition` or any of the `tile_top_left`, `tile_top_right`, `tile_bottom_left`, or `tile_bottom_right` fields.
+
 
 ## JSON: fields of each `animations` item (all required)
 

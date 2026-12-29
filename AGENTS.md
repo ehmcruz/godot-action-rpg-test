@@ -24,7 +24,7 @@ Game made with the Godot engine (version 4.8, GDScript language).
 - All artwork are stored in the `assets/` folder.
 - Never create or edit image files; artwork is produced by humans or by another AI, referred to as Designer.
 - Read `TILESET.md` before making any tilemap-related changes.
-- When creating a scene with tilesets, use one `TileMapLayer` per object category (for example: floor, buildins, objects, and any other category).
+- When creating a scene with tilesets, use one `TileMapLayer` per object type (for example: floor, buildins, objects, and any other type).
 - When placing a large tileset object on a TileMapLayer, paint every tile it occupies, not only the top-left tile.
 - Fill all the tiles of the floor TileMapLayer.
 
