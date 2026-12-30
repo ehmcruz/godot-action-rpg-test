@@ -2,5 +2,13 @@
 .godot/
 /android/
 *.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
 *.svg
-
+*.wav
+*.mp3
+*.ogg
+*.aac
+*.flac

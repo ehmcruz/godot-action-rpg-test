@@ -1,4 +1,4 @@
 extends Node2D
 class_name Map
 
-var id
+var id : game_manager.MapID

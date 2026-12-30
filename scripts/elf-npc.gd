@@ -9,7 +9,8 @@ func _ready () -> void:
 	self.anim.play("idle_down")
 
 func interact () -> void:
-	Dialogic.start("timeline-npc-elf-KillSkel")
+	var timeline = quest_manager.current_quest.get_dialogue(self, game_manager.current_level)
+	Dialogic.start(timeline)
 
 func _unhandled_input (event: InputEvent) -> void:
 	if self.player_in_range and event.is_action_pressed("interact"):

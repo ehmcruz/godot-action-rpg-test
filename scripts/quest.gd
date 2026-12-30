@@ -9,3 +9,6 @@ func on_level_loaded (level_: Level) -> void:
 
 func on_level_unloaded (level_: Level) -> void:
 	pass
+
+func get_dialogue (character_: Character, level_: Level) -> String:
+	return ""

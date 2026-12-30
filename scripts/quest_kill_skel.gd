@@ -24,5 +24,10 @@ func on_level_unloaded (level_: Level) -> void:
 	if level:
 		level.remove_child(self.boss)
 
+func get_dialogue (character_: Character, level_: Level) -> String:
+	if character_ is ElfNpc:
+		return "timeline-npc-elf-KillSkel"
+	return ""
+
 func _on_boss_killed_received (_character: Character) -> void:
 	quest_manager.on_quest_finish()
