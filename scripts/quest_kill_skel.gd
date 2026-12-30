@@ -9,6 +9,7 @@ func _init () -> void:
 	self.level_of_map[GameManager.MapID.Forest] = GameManager.LevelID.Forest_00
 	self.level_of_map[GameManager.MapID.City] = GameManager.LevelID.City_00
 	self.boss = self.boss_scene.instantiate()
+	self.boss.signal_killed.connect(self._on_boss_killed_received)
 	print("quest ", self.id, " created")
 
 func on_level_loaded (level_: Level) -> void:
@@ -23,6 +24,5 @@ func on_level_unloaded (level_: Level) -> void:
 	if level:
 		level.remove_child(self.boss)
 
-func on_enemy_destroyed (enemy: Enemy) -> void:
-	if enemy == self.boss:
-		quest_manager.on_quest_finish()
+func _on_boss_killed_received (_character: Character) -> void:
+	quest_manager.on_quest_finish()

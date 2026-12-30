@@ -46,6 +46,9 @@ _data = {
 &"idle_down": SubResource("Animation_idled")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_inter"]
+radius = 1.0
+
 [node name="ElfNpc" unique_id=232815829 instance=ExtResource("1_chara")]
 script = ExtResource("2_elfsc")
 
@@ -62,3 +65,13 @@ shape = SubResource("RectangleShape2D_elfco")
 
 [node name="animation" type="AnimationPlayer" parent="." index="2" unique_id=2082837983]
 libraries/ = SubResource("AnimationLibrary_elfli")
+
+[node name="interaction_area" type="Area2D" parent="." index="3" unique_id=1377531634]
+collision_layer = 0
+
+[node name="collider" type="CollisionShape2D" parent="interaction_area" index="0" unique_id=1838493539]
+position = Vector2(0, -0.15)
+shape = SubResource("CircleShape2D_inter")
+
+[connection signal="body_entered" from="interaction_area" to="." method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="interaction_area" to="." method="_on_interaction_area_body_exited"]

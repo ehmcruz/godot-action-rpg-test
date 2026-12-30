@@ -9,6 +9,3 @@ func on_level_loaded (level_: Level) -> void:
 
 func on_level_unloaded (level_: Level) -> void:
 	pass
-
-func on_enemy_destroyed (enemy: Enemy) -> void:
-	pass

@@ -13,7 +13,8 @@ var quest_types = {
 	QuestID.Foo : Quest_Foo,
 }
 
-func _init () -> void:
+# called by game_manager when the game starts
+func init () -> void:
 	self.current_quest = self.quest_types[QuestID.KillSkel].new()
 	
 func on_quest_finish () -> void:

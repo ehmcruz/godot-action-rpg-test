@@ -63,13 +63,13 @@ func _physics_process (delta: float) -> void:
 
 	# Move the character
 	#position += direction * speed * dt
-	move_and_collide(dir_vector * self.speed * delta)
+	self.move_and_collide(dir_vector * self.speed * delta)
 
 func _input (event: InputEvent) -> void:
 	if event.is_action_pressed("attack"):
 		self.state = State.Attack
 		
-		match dir:
+		match self.dir:
 			Direction.Left:
 				self.anim.play("attack_right")
 				self.hitbox.get_node("left").disabled = false

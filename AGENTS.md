@@ -20,6 +20,7 @@ Game made with the Godot engine (version 4.8, GDScript language).
 - Use English in all file and folder names.
 - Use English names for all variables, functions, classes, and other code identifiers.
 - Indent with TAB characters, never spaces.
+- Always use `self` when reading or modifying a property and when calling a method on the current object.
 
 ## Image assets
 - All artwork are stored in the `assets/` folder.

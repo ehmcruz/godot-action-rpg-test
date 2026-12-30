@@ -29,6 +29,7 @@ var player : Player = null
 var current_level : Level = null
 var root : Node2D = null
 
+# called by root node when the game starts
 func init (root_: Node2D) -> void:
 	self.root = root_
 	self.player = self.player_scene.instantiate()
@@ -45,6 +46,9 @@ func init (root_: Node2D) -> void:
 	self.world.add_child(self.current_level)
 	self.player.position = self.current_level.get_node("player_start_pos").position
 	self.world.add_child(self.player)
+
+	quest_manager.init()
+	quest_manager.current_quest.on_level_loaded(self.current_level)
 
 func change_map (map_id: MapID) -> void:
 	var current_map_id : MapID = self.current_level.map.id
@@ -63,9 +67,6 @@ func change_map (map_id: MapID) -> void:
 	self.player.set_deferred("position", position)
 	
 	quest_manager.current_quest.on_level_loaded(next_level)
-
-func on_enemy_destroyed (enemy: Enemy) -> void:
-	quest_manager.current_quest.on_enemy_destroyed(enemy)
 
 func on_quest_finish () -> void:
 	var map : Map = self.current_level.get_node("map")
