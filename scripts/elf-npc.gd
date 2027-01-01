@@ -9,7 +9,7 @@ func _ready () -> void:
 	self.anim.play("idle_down")
 
 func interact () -> void:
-	var timeline = quest_manager.current_quest.get_dialogue(self, game_manager.current_level)
+	var timeline = quest_manager.current_quest.get_dialogue(self, gm.current_level)
 	#Dialogic.start(timeline)
 	var cutscene : Cutscene = self.create_cutscene()
 	cutscene_manager.play(cutscene)

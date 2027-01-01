@@ -1,5 +1,5 @@
 extends Node2D
 class_name Level
 
-var id : game_manager.LevelID
+var id : gm.LevelID
 var map : Map = null

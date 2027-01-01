@@ -18,7 +18,7 @@ func play (cutscene: Cutscene) -> bool:
 		return false
 
 	# The game camera lives inside the SubViewport, not in the root viewport
-	self.camera = game_manager.world.get_viewport().get_camera_2d()
+	self.camera = gm.world.get_viewport().get_camera_2d()
 	self.saved_zoom = self.camera.zoom
 	self.saved_rotation = self.camera.rotation
 	self.saved_ignore_rotation = self.camera.ignore_rotation
@@ -37,7 +37,7 @@ func _physics_process (delta: float) -> void:
 		self.current_cutscene.update(delta)
 
 func _set_gameplay_enabled (enabled: bool) -> void:
-	var player : Player = game_manager.player
+	var player : Player = gm.player
 	player.set_physics_process(enabled)
 	player.set_process_input(enabled)
 	self.camera.set_process(enabled)
