@@ -25,6 +25,7 @@ Units="*res://scripts/units.gd"
 game_manager="*res://scripts/game_manager.gd"
 quest_manager="*res://scripts/quest_manager.gd"
 Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+cutscene_manager="*res://scripts/cutscene-manager/cutscene_manager.gd"
 
 [dialogic]
 

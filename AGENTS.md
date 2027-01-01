@@ -6,6 +6,7 @@ Game made with the Godot engine (version 4.8, GDScript language).
 ## About the game
 - Genre: RPG.
 - 2D top-down gameplay.
+- Uses GDScript for game logic and scripting.
 
 ## Folder structure
 - `assets/`: images, sounds, and music.
@@ -21,6 +22,7 @@ Game made with the Godot engine (version 4.8, GDScript language).
 - Use English names for all variables, functions, classes, and other code identifiers.
 - Indent with TAB characters, never spaces.
 - Always use `self` when reading or modifying a property and when calling a method on the current object.
+- Always declare explicit types for variables and constants, including collection element types when applicable.
 
 ## Image assets
 - All artwork are stored in the `assets/` folder.
