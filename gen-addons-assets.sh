@@ -17,6 +17,9 @@ find assets -regextype posix-extended \( -type d -o -type f -iregex ".*\.($exten
 # --no-recursion stops tar from adding every file inside the listed folders
 tar -czf "$output" --no-recursion --null -T "$file_list"
 
+# Pack the addons folder, excluding its placeholder file.
+tar -czf addons.tar.gz --exclude='addons/.gitkeep' addons
+
 echo "Contents of $output:"
 # Read the list back from the archive and print it as an indented tree.
 # "/" is swapped for \001 while sorting so each folder stays together with its contents.
@@ -27,3 +30,5 @@ tar -tzf "$output" --quoting-style=literal | tr '/' '\001' | LC_ALL=C sort | tr 
 }'
 
 echo "Created $output"
+echo "Created addons.tar.gz"
+
