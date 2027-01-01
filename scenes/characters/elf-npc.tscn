@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cxv42qtlob5vl"]
 
 [ext_resource type="PackedScene" uid="uid://u4pgq8hntw86" path="res://scenes/characters/character.tscn" id="1_chara"]
-[ext_resource type="Script" uid="uid://b0kggky3osu5o" path="res://scripts/elf-npc.gd" id="2_elfsc"]
+[ext_resource type="Script" uid="uid://b0kggky3osu5o" path="res://scripts/characters/elf-npc.gd" id="2_elfsc"]
 [ext_resource type="Texture2D" uid="uid://cx7f521c6gnwa" path="res://assets/sprites/npcs/elf-idle.png" id="3_elftx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_elfco"]

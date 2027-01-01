@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://uyl4055y6lnx"]
 
-[ext_resource type="Script" uid="uid://ccu7rpqhj1uiw" path="res://scripts/map_city.gd" id="1_ccab4"]
+[ext_resource type="Script" uid="uid://ccu7rpqhj1uiw" path="res://scripts/maps/map_city.gd" id="1_ccab4"]
 [ext_resource type="TileSet" uid="uid://cresikdfqs4kc" path="res://resources/tiles.tres" id="2_f2tl4"]
 [ext_resource type="PackedScene" uid="uid://18t321xkjcw1" path="res://scenes/decoration/tree_00.tscn" id="5_2wkso"]
 [ext_resource type="PackedScene" uid="uid://b6gy7lai3ukbb" path="res://scenes/decoration/house_00.tscn" id="6_f85x5"]

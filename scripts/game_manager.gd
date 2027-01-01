@@ -25,6 +25,7 @@ var world_view_scene = preload("res://scenes/world_view.tscn")
 var player_scene = preload("res://scenes/characters/player.tscn")
 
 var world : Node2D
+var world_camera : Camera2D
 var player : Player = null
 var current_level : Level = null
 var root : Node2D = null
@@ -40,6 +41,7 @@ func init (root_: Node2D) -> void:
 	self.root.add_child(world_view)
 	
 	self.world = world_view.get_node("subviewport_container").get_node("subviewport").get_node("world")
+	self.world_camera = world_view.get_node("subviewport_container").get_node("subviewport").get_node("camera")
 
 	self.current_level = self.level_scenes[LevelID.Forest_00].instantiate()
 	self.current_level.name = "level"

@@ -17,5 +17,5 @@ render_target_update_mode = 4
 
 [node name="world" parent="subviewport_container/subviewport" unique_id=1858852748 instance=ExtResource("1_jcdab")]
 
-[node name="Camera2D" type="Camera2D" parent="subviewport_container/subviewport" unique_id=631312764]
+[node name="camera" type="Camera2D" parent="subviewport_container/subviewport" unique_id=631312764]
 script = ExtResource("2_uf3wh")

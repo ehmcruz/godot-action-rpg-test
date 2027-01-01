@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://bqhmn6w833r2l"]
 
-[ext_resource type="Script" uid="uid://d0fi2qgc6gti6" path="res://scripts/map_forest.gd" id="1_6y4gl"]
+[ext_resource type="Script" uid="uid://d0fi2qgc6gti6" path="res://scripts/maps/map_forest.gd" id="1_6y4gl"]
 [ext_resource type="TileSet" uid="uid://cresikdfqs4kc" path="res://resources/tiles.tres" id="2_fjxt4"]
-[ext_resource type="PackedScene" path="res://scenes/characters/elf-npc.tscn" id="4_qp3yj"]
+[ext_resource type="PackedScene" uid="uid://cxv42qtlob5vl" path="res://scenes/characters/elf-npc.tscn" id="4_qp3yj"]
 [ext_resource type="PackedScene" uid="uid://18t321xkjcw1" path="res://scenes/decoration/tree_00.tscn" id="5_6nb3w"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0u4mg"]

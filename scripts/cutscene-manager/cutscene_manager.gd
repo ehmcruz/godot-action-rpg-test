@@ -18,7 +18,7 @@ func play (cutscene: Cutscene) -> bool:
 		return false
 
 	# The game camera lives inside the SubViewport, not in the root viewport
-	self.camera = gm.world.get_viewport().get_camera_2d()
+	self.camera = gm.world_camera
 	self.saved_zoom = self.camera.zoom
 	self.saved_rotation = self.camera.rotation
 	self.saved_ignore_rotation = self.camera.ignore_rotation
